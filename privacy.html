@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10151d">
+    <meta name="description" content="How Biemora Studio handles Origin Host player accounts, multiplayer, rewarded ads and privacy requests.">
+    <meta name="referrer" content="no-referrer">
+    <title>Privacy policy | Origin Host | Biemora Studio</title>
+    <style>
+        :root {
+            color-scheme: dark;
+            --base: #10151d;
+            --surface: #172230;
+            --line: #314050;
+            --text: #f1f5fc;
+            --body: #c3cfdf;
+            --muted: #a2b2c6;
+            --aqua: #8bdce2;
+            --gold: #ffb576;
+            font: 17px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+            background: var(--base);
+            color: var(--text);
+            scroll-padding-top: 20px;
+        }
+        * { box-sizing: border-box; }
+        body, h1, h2, h3, p, ol, ul { margin: 0; }
+        body { overflow-wrap: anywhere; }
+        a { color: var(--aqua); text-underline-offset: .22em; text-decoration-thickness: 1px; }
+        a:hover { color: white; }
+        a:focus-visible, summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 5px; }
+        .skip { position: absolute; z-index: 1; left: 1rem; top: -12rem; background: var(--base); padding: 12px; }
+        .skip:focus { top: 1rem; }
+        .wrap { max-width: 1176px; margin-inline: auto; padding-inline: clamp(20px, 5vw, 56px); }
+        .mast { border-bottom: 1px solid var(--line); }
+        .mast .wrap, footer .wrap, .links, .brand, .brand b, .stamp, .mast nav {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .mast .wrap, footer .wrap { justify-content: space-between; flex-wrap: wrap; }
+        .mast .wrap { min-height: 76px; padding-block: 18px; }
+        .brand, .mast nav a { color: var(--text); text-decoration: none; }
+        .brand, .brand b { gap: 10px; }
+        .brand b { font-size: .94rem; letter-spacing: .105em; line-height: 1; }
+        .brand b span { color: var(--aqua); font-size: .75rem; }
+        .mast nav { gap: 25px; }
+        .mast nav a, footer { font-size: .85rem; }
+        .mast nav a:hover, .brand:hover { color: var(--aqua); }
+        .mast nav a:last-child { color: var(--aqua); }
+        .mast nav a:hover { text-decoration: underline; }
+        .intro { border-bottom: 1px solid var(--line); isolation: isolate; position: relative; overflow: hidden;
+                 background: linear-gradient(114deg,#172330 0%,#121c28 55%,#172031 100%); }
+        .intro .wrap { position: relative; padding-block: clamp(34px,5vw,62px); }
+        .intro .sky { position: absolute; right: 0; top: 50%; transform: translateY(-50%); z-index: -1; width: 35%; }
+        .stamp, .index-title, .mobile summary { color: var(--aqua); font-weight: 700; font-size: .71rem; letter-spacing: .145em; text-transform: uppercase; }
+        .stamp { gap: 14px; flex-wrap: wrap; row-gap: 3px; }
+        .stamp time { border-left: 1px solid #607289; color: var(--muted); padding-left: 14px; letter-spacing: .04em; font-weight: 500; text-transform: none; font-size: .79rem; }
+        h1 { font-size: clamp(2.3rem,5.1vw,3.85rem); line-height: 1.08; letter-spacing: -.048em; font-weight: 720; margin: 17px 0 16px; }
+        .intro h1, .intro p { max-width: 67%; }
+        .intro p { font-size: 1.06rem; line-height: 1.59; max-width: min(64%, 63ch); }
+        p, li { color: var(--body); }
+        strong { color: var(--text); font-weight: 620; }
+        .reading { display: grid; gap: clamp(44px, 6vw, 92px); grid-template-columns: 243px minmax(0, 1fr); padding-block: 52px 80px; }
+        aside { align-self: start; position: sticky; top: 28px; }
+        .index-title { color: var(--muted); margin: 6px 0 14px; }
+        .toc { display: grid; }
+        .toc a { display: flex; align-items: baseline; gap: 14px; padding: 11px 2px; border-bottom: 1px solid var(--line); color: var(--body); line-height: 1.45; text-decoration: none; font-size: .9rem; }
+        .toc a:hover, .toc a:focus-visible { color: var(--aqua); }
+        .toc small { color: var(--aqua); letter-spacing: .03em; font: .74rem/1.4 ui-monospace,monospace; }
+        aside .quick { margin-top: 30px; }
+        .quick a { font-size: .875rem; }
+        .quick p { font-size: .845rem; }
+        .quick .index-title { margin-bottom: 6px; font-size: .71rem; }
+        .mobile { display: none; }
+        article { width: 100%; max-width: 736px; }
+        article section + section { border-top: 1px solid var(--line); padding-top: 36px; margin-top: 38px; }
+        h2 { font-size: clamp(1.38rem,2.5vw,1.73rem); line-height: 1.24; letter-spacing: -.024em; margin-bottom: 17px; }
+        section:target h2 { color: var(--aqua); }
+        h3 { font-size: 1.12rem; line-height: 1.4; margin-bottom: 8px; }
+        article p + p, article ul + p, article ol + p { margin-top: 16px; }
+        .contact { margin: 24px 0; padding: clamp(18px,3vw,27px); border: 1px solid #3a5969; border-radius: 14px; background: var(--surface); }
+        section > :last-child { margin-bottom: 0; }
+        .action { display: inline-flex; align-items: center; justify-content: space-between; margin-top: 18px; gap: 20px;
+                  min-height: 48px; border-radius: 7px; background: var(--aqua); color: #101e25; padding: 9px 18px; font-weight: 675; font-size: .92rem; line-height: 1.4; text-decoration: none; }
+        .action span { font-size: 1.3em; }
+        .action:hover { background: #b2f7f8; color: #101e25; }
+        .callout { border-left: 3px solid var(--gold); padding-left: 16px; font-size: .95rem; color: #ffdbb7; }
+        .steps, .items { padding-left: 1.42rem; margin-block: 17px; }
+        .steps li, .items li { padding-left: .35rem; margin-top: .58rem; }
+        li::marker { color: var(--aqua); font-weight: bold; }
+        kbd { font: 600 .91em/1.3 ui-monospace, monospace; letter-spacing: .04em; padding: 2px 6px; border-radius: 4px; border: 1px solid #4e5d6f; color: white; }
+        footer { color: var(--muted); border-top: 1px solid var(--line); }
+        footer .wrap { padding-block: 27px; }
+        .links { flex-wrap: wrap; row-gap: 8px; }
+        .links a { text-decoration: none; }
+        .links a:hover { text-decoration: underline; }
+        @media (max-width: 900px) {
+            :root { font-size: 16px; }
+            .intro h1 { max-width: 75%; }
+            .intro .sky { width: 32%; }
+            .reading { grid-template-columns: minmax(0,1fr); gap: 28px; padding-block: 20px 52px; }
+            .reading > * { width: 100%; max-width: 736px; margin: auto; }
+            aside { display: none; }
+            .mobile { display: block; border-bottom: 1px solid var(--line); }
+            .mobile summary { font-size: .8rem; padding-block: 12px 16px; cursor: pointer; }
+            .mobile nav { padding-bottom: 14px; }
+            .mobile a { padding-block: 13px; }
+            .mobile nav a:last-child { border: none; }
+        }
+        @media (max-width: 690px) {
+            .mast .wrap { min-height: 64px; padding-block: 16px; }
+            .mast nav a:first-child, .brand b span { display: none; }
+            .mast nav { gap: 0; }
+            .mast .wrap { gap: 12px; }
+            .brand svg { width: 28px; }
+            .brand { gap: 7px; }
+            .brand b { font-size: .86rem; }
+            .intro p, .intro h1 { max-width: 100%; }
+            .intro p { font-size: 1rem; }
+            .intro .sky { width: 265px; opacity: .14; top: 22%; right: -110px; }
+            .stamp { gap: 10px; row-gap: 6px; font-size: .68rem; }
+            .stamp time { padding-left: 10px; font-size: .75rem; }
+            h1 { font-size: clamp(2rem,8.8vw,2.7rem); letter-spacing: -.04em; }
+            article section + section { margin-top: 29px; padding-top: 29px; }
+            footer .wrap { justify-content: flex-start; }
+            .links { font-size: .83rem; }
+        }
+        @media (max-height: 620px) { aside { position: static; } }
+        @media print {
+            :root { font: 11pt/1.45 system-ui,sans-serif; color-scheme: light; }
+            * { background: none !important; color: black !important; }
+            .skip, .mast, .sky, aside, .mobile, footer { display: none; }
+            .wrap, .intro .wrap, .reading { display: block; padding: 0; }
+            .intro { margin-bottom: 18pt; padding-bottom: 12pt; }
+            .intro p, .intro h1, article { max-width: none; }
+            h1 { font-size: 24pt; }
+            h2, h3 { break-after: avoid; }
+            .contact, li { break-inside: avoid; }
+            article section + section { padding-top: 11pt; margin-top: 12pt; }
+        }
+    </style>
+</head>
+<body id="top">
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="mast">
+        <div class="wrap">
+            <a class="brand" href="../../" aria-label="Biemora Studio home">
+                <svg aria-hidden="true" width="34" height="32" viewBox="0 0 36 32" fill="none">
+                    <circle cx="18" cy="16" r="11" fill="#ffac70"/>
+                    <ellipse cx="18" cy="16" rx="17" ry="5.6" stroke="#10151d" stroke-width="5" transform="rotate(-26 18 16)"/>
+                    <ellipse cx="18" cy="16" rx="17" ry="5.6" stroke="#9ae3e6" stroke-width="1.8" transform="rotate(-26 18 16)"/>
+                    <path d="M7 16a11 11 0 0 1 20.9-4.8L18 16H7" fill="#ffac70"/>
+                </svg>
+                <b>BIEMORA<span>/ STUDIO</span></b>
+            </a>
+            <nav aria-label="Game">
+                <a href="./">Origin Host</a>
+                <a href="./delete-account.html">Delete account <span aria-hidden="true">→</span></a>
+            </nav>
+        </div>
+    </header>
+    <main id="content">
+        <div class="intro">
+            <div class="wrap">
+                <svg class="sky" aria-hidden="true" focusable="false" viewBox="0 0 438 328" xmlns="http://www.w3.org/2000/svg" fill="none">
+                    <defs>
+                        <radialGradient id="glow">
+                            <stop stop-color="#ff7941" stop-opacity=".25"/>
+                            <stop offset="1" stop-color="#ff7941" stop-opacity="0"/>
+                        </radialGradient>
+                        <radialGradient id="surface" cx=".26" cy=".16" r=".92">
+                            <stop stop-color="#ffd197"/><stop offset=".28" stop-color="#f9915b"/>
+                            <stop offset=".56" stop-color="#b44937"/><stop offset=".86" stop-color="#4b2b39"/>
+                            <stop offset="1" stop-color="#222436"/>
+                        </radialGradient>
+                        <clipPath id="planet"><circle cx="223" cy="163" r="81"/></clipPath>
+                    </defs>
+                    <circle cx="214" cy="155" r="154" fill="url(#glow)"/>
+                    <g stroke="#88b4cf" stroke-width="1">
+                        <circle cx="223" cy="163" r="121" stroke-opacity=".21"/>
+                        <circle cx="223" cy="163" r="144" stroke-opacity=".18" stroke-dasharray="2 9"/>
+                        <ellipse cx="223" cy="163" rx="193" ry="55" transform="rotate(-24 223 163)" stroke="#9ceafa" stroke-opacity=".36"/>
+                    </g>
+                    <circle cx="223" cy="163" r="81" fill="url(#surface)"/>
+                    <g clip-path="url(#planet)" transform="rotate(-24 223 163)">
+                        <path fill="#ffbc81" opacity=".27" d="M165 84l19 14 28-6 16 7-5 10-34-7-30 10-8 15 19 3 29-10 7 6 19-3 8 7 37-6 32-18L260 68z"/>
+                        <path fill="#8d3932" opacity=".36" d="M127 160l35-7 22 6 17-17 24 2 18 9 26-2 11-9 37 4v19l-41 6-13-4-28 6-23-8-40 8-37-2z"/>
+                        <path fill="#ffac73" opacity=".24" d="M150 180l43 4 8-5 38 5 22-5 60 4-7 12-64-5-12 8-26-7-27 3z"/>
+                        <path fill="#ee7e63" opacity=".16" d="M160 201l26 4 24-3 24 9 16-4 47 6-24 11-31-4-25 4-21-6-27 7z"/>
+                        <path fill="#1c2032" opacity=".44" d="M213 77C325 157 201 228 134 153L119 241l140 43 97-67-30-131z"/>
+                        <ellipse cx="223" cy="163" rx="193" ry="55" stroke="#c6f3ff" stroke-opacity=".65"/>
+                    </g>
+                    <g fill="#a3e5f2">
+                        <circle cx="376" cy="63" r="4.5"/><circle cx="114" cy="217" r="3"/>
+                        <circle cx="58" cy="121" r="1.7"/><circle cx="111" cy="280" r="1.7"/>
+                        <circle cx="343" cy="246" r="1.5"/><circle cx="132" cy="38" r="1.5"/>
+                        <circle cx="172" cy="292" r="1.6"/><circle cx="20" cy="192" r="1.6"/>
+                        <circle cx="332" cy="196" r="1.1"/><circle cx="412" cy="166" r="1.2"/>
+                    </g>
+                    <path stroke="#c1e9f4" opacity=".75" d="M82 80h12m-6-6v12m251 135h12m-6-6v12m40-70h7m-3.5-3.5v7"/>
+                </svg>
+                <div class="stamp">Origin Host <time datetime="2026-12-23">Updated 23 December 2026</time></div>
+                <h1>Privacy policy</h1>
+                <p>Biemora Studio runs Origin Host. Here’s what we use when you play, what others can see and how you can manage your data.</p>
+            </div>
+        </div>
+        <div class="wrap reading">
+            <aside aria-label="Page navigation">
+                <p class="index-title">On this page</p>
+                <nav class="toc" aria-label="On this page">
+                    <a href="#game"><small aria-hidden="true">01</small>Game and account data</a>
+                    <a href="#players"><small aria-hidden="true">02</small>Other players</a>
+                    <a href="#ads"><small aria-hidden="true">03</small>Rewarded ads</a>
+                    <a href="#services"><small aria-hidden="true">04</small>Providers and security</a>
+                    <a href="#retention"><small aria-hidden="true">05</small>Data retention</a>
+                    <a href="#rights"><small aria-hidden="true">06</small>Rights and contact</a>
+                </nav>
+                <div class="quick">
+                    <p class="index-title">Player support</p>
+                    <a href="mailto:biemora.dev@gmail.com?subject=Origin%20Host%20support">biemora.dev@gmail.com</a>
+                </div>
+            </aside>
+            <details class="mobile">
+                <summary>On this page</summary>
+                <nav class="toc" aria-label="On this page">
+                    <a href="#game"><small aria-hidden="true">01</small>Game and account data</a>
+                    <a href="#players"><small aria-hidden="true">02</small>Other players</a>
+                    <a href="#ads"><small aria-hidden="true">03</small>Rewarded ads</a>
+                    <a href="#services"><small aria-hidden="true">04</small>Providers and security</a>
+                    <a href="#retention"><small aria-hidden="true">05</small>Data retention</a>
+                    <a href="#rights"><small aria-hidden="true">06</small>Rights and contact</a>
+                </nav>
+            </details>
+            <article aria-label="Privacy policy">
+                <section id="game">
+                    <h2>What the game uses</h2>
+                    <p><strong>On your device.</strong> Origin Host saves preferences and local outfit choices so you can pick up where you left off. You can play solo without creating an online profile. In a local network match, the host receives the connecting devices’ network addresses. Players share names and game actions with the host to run the match.</p>
+                    <p><strong>When you sign in.</strong> On Android, the game can check your Google Play Games sign-in status and restore an existing game session at launch. When you sign in to Origin Host, our server verifies a credential issued by Google. We use a Google account identifier to link you to an Origin Host player ID. If Google Play Games verification succeeds, we also use your Play Games player ID. We keep session records so you can stay signed in. We never need your Google password.</p>
+                    <p><strong>When you play online.</strong> We use your nickname, friend code, profile, equipment and multiplayer actions to run rooms and matches. We save results, play time, statistics, levels, achievements, items, rentals and your voucher and Marsium transaction history. This lets us restore progress, give rewards and prevent duplicate credits.</p>
+                    <p><strong>When you contact us.</strong> We use your email address, message and any details you choose to send to verify your request and help you. Please keep passwords, sign-in codes and payment details out of your messages.</p>
+                </section>
+                <section id="players">
+                    <h2>What other players can see</h2>
+                    <p>Players in your room can see your nickname, appearance, actions and messages you share in a meeting. Keep personal information out of your nickname and chat. Other players may save what you share.</p>
+                    <p>Someone who knows your friend code can look up your nickname unless either of you has blocked the other. Accepted friends can also see your online status, game profile, equipped items, statistics and achievements. Other players cannot see your Google sign-in details or currency balances on your profile.</p>
+                    <p>We process friend requests, invitations and blocks to manage who can reach you. If someone reports a player, our moderators can review the player IDs, report category, match context and review notes to investigate abuse and apply or review restrictions.</p>
+                </section>
+                <section id="ads">
+                    <h2>Rewarded ads on Android</h2>
+                    <p>Watching a video is optional. You can close a reward offer and keep playing. Skipping a video can mean you do not receive the extra reward.</p>
+                    <p><strong>Privacy choices.</strong> At launch, Google’s User Messaging Platform checks which privacy choices apply. It may store your choices on your device. Where available, open <strong>Video Rewards</strong> and select <strong>Ad Privacy</strong> to review your choices, change them or withdraw consent. This also lets you see the partners listed in the consent message.</p>
+                    <p><strong>Ad delivery.</strong> Google AdMob and its ad partners use information to deliver and measure ads, analyze performance and prevent fraud. Personalized ads depend on your choices and the rules that apply to you. Google’s Mobile Ads SDK collects and shares the following data.</p>
+                    <ul class="items">
+                        <li>Your IP address, which can be used to estimate your general location.</li>
+                        <li>Interactions such as app launches, taps and video views.</li>
+                        <li>Diagnostics such as crash reports, launch times and performance data.</li>
+                        <li>Identifiers such as your Android advertising ID and app set ID, and where applicable, identifiers related to accounts on your device.</li>
+                    </ul>
+                    <p><strong>Reward verification.</strong> We give Google a random, single-use reference for the offer. Google sends a signed confirmation to our server with that reference, the ad unit, transaction ID, time and reward details. We match it to your account so you receive the correct reward only once. Rewards include vouchers, Marsium, match bonuses and temporary outfits. The reference itself contains no nickname or email address.</p>
+                    <p>Read <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps</a> and manage your Google advertising preferences in <a href="https://myadcenter.google.com/">My Ad Center</a>.</p>
+                </section>
+                <section id="services">
+                    <h2>Service providers and security</h2>
+                    <p><strong>Biemora Studio</strong> operates Origin Host and is responsible for the player data described here. We host our game server and account database with <strong>OVHcloud in Spain</strong>. We use encrypted connections for the online game and account services. On supported Android devices we protect the saved sign-in credential using Android Keystore.</p>
+                    <p>Our services process IP addresses and connection information to deliver game traffic, limit excessive requests and investigate faults or attacks. Authorized staff can access relevant information for support, security and moderation. We may also disclose information when legally required.</p>
+                    <p><strong>Google</strong> provides sign-in, Play Games, privacy messaging, rewarded ads and the email service we use for support. See <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>. <strong>GitHub Pages</strong> hosts this website and logs visitor IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+                    <p>These providers may process data outside your country, including outside the European Economic Area. Their privacy notices describe where they process information and the safeguards they use. You can contact us about transfers affecting your data.</p>
+                </section>
+                <section id="retention">
+                    <h2>How long data stays</h2>
+                    <p><strong>Account records.</strong> We keep your profile, progress, inventory, completed rewards and transaction history while the account exists. When you start a new reward request, we clear unclaimed ad requests for the account that are at least 25 hours old. Friend links, blocks and reports may be removed sooner. A sign-in session expires after 30 days at most and can end earlier. Expired session records are cleared in batches.</p>
+                    <p><strong>After deletion.</strong> Once deletion succeeds, we remove the account and its linked player records from the active database. Older copies may still contain those records until backup rotation replaces them. We keep the latest <strong>14 successful backups</strong>. The schedule runs daily, and extra backups or failed runs can change the number of days this covers.</p>
+                    <p><strong>Security records.</strong> A separate record of administrative decisions may retain internal IDs, the action, date, reason and restriction details after account deletion. This history helps us investigate misuse and review moderation decisions. It currently has no automatic expiry.</p>
+                    <p><strong>Support and technical records.</strong> We keep correspondence and operational logs as needed to resolve the issue, investigate abuse, handle disputes or meet legal duties. Services such as Google and GitHub apply their own retention rules to the information they control.</p>
+                    <p>Signing out or uninstalling the game leaves the online account in place. Clearing local app data removes your local preferences. You can <a href="./delete-account.html">delete your account in the game or request deletion by email</a>.</p>
+                </section>
+                <section id="rights">
+                    <h2>Your rights and choices</h2>
+                    <p>Where European data protection law applies, we process data needed to provide the game features you request under our agreement with you. We rely on our legitimate interests in protecting players, maintaining the service and preventing fraud. We rely on consent where required for advertising or device storage, and on legal obligations where applicable.</p>
+                    <p>Depending on where you live, you can ask to see, correct or delete your data, obtain a portable copy or restrict how we use it. You can object to certain uses and complain to your local data protection authority. You can withdraw consent at any time. This does not affect the lawfulness of earlier processing.</p>
+                    <p>If you are a parent or guardian concerned about a child’s information, contact us so we can investigate and help remove it where appropriate. Please avoid sending identity documents in your first message.</p>
+                    <p>We may need to verify that the account is yours. We normally respond to and process email requests within <strong>30 days</strong>, subject to applicable law. We will let you know if we need more information or time.</p>
+                    <div class="contact">
+                        <h3>Contact Biemora Studio</h3>
+                        <p>For questions about privacy or a request about your information, email <a href="mailto:biemora.dev@gmail.com?subject=Origin%20Host%20privacy%20request">biemora.dev@gmail.com</a>.</p>
+                        <a class="action" href="./delete-account.html">Account deletion options<span aria-hidden="true">→</span></a>
+                    </div>
+                </section>
+            </article>
+        </div>
+    </main>
+    <footer>
+        <div class="wrap">
+            <span>© Biemora Studio</span>
+            <nav aria-label="Footer" class="links">
+                <a href="./">Origin Host</a>
+                <a href="./privacy.html">Privacy</a>
+                <a href="./terms.html">Terms</a>
+                <a href="./delete-account.html">Account deletion</a>
+                <a href="#top">Back to top ↑</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
